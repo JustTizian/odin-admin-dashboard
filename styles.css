@@ -161,8 +161,8 @@ div > h5{
 }
 .project-cards-container{
     display: grid;
-    grid-template: 1fr 1fr 1fr / 1fr 1fr;
-    row-gap: 30px;
+    grid-template: 1fr 1fr 1fr / repeat(auto-fit, 350px);
+    gap: 30px;
     margin-left: 20px;
 }
 .project-card{
