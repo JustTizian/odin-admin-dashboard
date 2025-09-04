@@ -1,0 +1,61 @@
+*,
+*::after,
+*::before {
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial;
+}
+
+
+ul {
+    list-style-type: none;
+}
+
+svg {
+    width: 25px;
+    fill: white;
+}
+
+.nav {
+    display: inline-grid;
+    height: 100vh;
+    background-color: #1992d4;
+    color: white;
+
+    grid-template-rows: auto 1fr 1fr;
+    row-gap: 20px;
+
+    padding-left: 20px;
+    padding-right: 50px;
+}
+
+.nav-title,
+.nav-section>li {
+    display: grid;
+    grid-template-columns: min-content 1fr;
+    align-items: center;
+}
+
+.nav>ul {
+    display: grid;
+    row-gap: 50px;
+}
+
+.nav-title {
+    padding-top: 20px;
+    gap: 10px;
+}
+
+.nav-title > svg{
+    width: 40px;
+}
+
+.nav-section>li {
+    padding: 10px 10px;
+    gap: 15px;
+}
